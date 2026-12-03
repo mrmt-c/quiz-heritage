@@ -24,7 +24,7 @@ h1 {
 button {
   border: none; /* ふちはなしにするよ */
   padding: 12px 24px; /* ボタンの中の余白を広めにとるよ */
-  margin: 10px; /* ボタン同士のすきまをあけるよ */
+  margin: 6px; /* ボタン同士のすきまをあけるよ */
   font-size: 1em; /* 文字の大きさはふつうくらいにするよ */
   border-radius: 8px; /* ボタンのすみを少し丸くするよ */
   background-color: #5c6f7b; /* 落ち着いたブルグレー */
@@ -77,7 +77,7 @@ h3 {
   display: flex;
   flex-direction: column; /* ← 縦に並べるよ！ */
   align-items: center;    /* ← ボタンを中央にそろえるよ */
-  gap: 10px;              /* ← ボタンの間にすきまをつけるよ */
+  gap: 6px;              /* ← ボタンの間にすきまをつけるよ */
   margin-top: 20px;
 }
 
@@ -96,7 +96,7 @@ h3 {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 10px;
+  gap: 6px;
   margin-top: 20px;
 }
 
@@ -173,6 +173,3 @@ h3 {
   }
 
 }
-
-
-
